@@ -1,0 +1,68 @@
+xdotrelu4_max_negative_test.tlv -> tests/xdotrelu4_max_negative_test.tlv
+xdotrelu4_max_positive_test.tlv -> tests/xdotrelu4_max_positive_test.tlv
+xdotrelu4_negative_test.tlv -> tests/xdotrelu4_negative_test.tlv
+xdotrelu4_newregisters.tlv -> tests/xdotrelu4_newregisters.tlv
+xdotrelu4_zero_test.tlv -> tests/xdotrelu4_zero_test.tlv
+custom_xdotrelu4_core/baseline_datapath.png -> images/baseline/baseline_datapath.png
+custom_xdotrelu4_core/baseline_pass.png -> images/baseline/baseline_pass.png
+custom_xdotrelu4_core/baseline_viz.png -> images/baseline/baseline_viz.png
+custom_xdotrelu4_core/pc_instr_opcode.png -> images/baseline/pc_instr_opcode.png
+custom_xdotrelu4_core/reg_x10_11_12.png -> images/baseline/reg_x10_11_12.png
+custom_xdotrelu4_core/src1_rf_wrdata.png -> images/baseline/src1_rf_wrdata.png
+custom_xdotrelu4_final_benchmark/custom_benchmark_cycle_count.png -> images/custom_benchmark/custom_benchmark_cycle_count.png
+custom_xdotrelu4_final_benchmark/custom_benchmark_execution.png -> images/custom_benchmark/custom_benchmark_execution.png
+custom_xdotrelu4_final_benchmark/custom_benchmark_instruction_count.png -> images/custom_benchmark/custom_benchmark_instruction_count.png
+custom_xdotrelu4_final_benchmark/custom_benchmark_pass.png -> images/custom_benchmark/custom_benchmark_pass.png
+custom_xdotrelu4_final_benchmark/custom_benchmark_registers.png -> images/custom_benchmark/custom_benchmark_registers.png
+lui_core/is_lui.png -> images/lui/is_lui.png
+lui_core/lui_instruction_fetch.png -> images/lui/lui_instruction_fetch.png
+lui_core/reg_value_11_12.png -> images/lui/reg_value_11_12.png
+lui_core/Screenshot 2026-11-29 001016.png -> images/lui/Screenshot 2026-11-29 001016.png
+lui_core/simulation_passed.png -> images/lui/simulation_passed.png
+standard_rv32im_mul_test/standard_mul_decode.png -> images/standard_mul/standard_mul_decode.png
+standard_rv32im_mul_test/standard_mul_execution_writeback.png -> images/standard_mul/standard_mul_execution_writeback.png
+standard_rv32im_mul_test/standard_mul_instruction_fetch.png -> images/standard_mul/standard_mul_instruction_fetch.png
+standard_rv32im_mul_test/standard_mul_register_values.png -> images/standard_mul/standard_mul_register_values.png
+standard_rv32im_mul_test/standard_mul_source_operands.png -> images/standard_mul/standard_mul_source_operands.png
+standard_rv32im_performance_testw/standard_shift_decode.png -> images/standard_shift/standard_shift_decode.png
+standard_rv32im_performance_testw/standard_shift_execution.png -> images/standard_shift/standard_shift_execution.png
+standard_rv32im_performance_testw/standard_shift_instruction_fetch.png -> images/standard_shift/standard_shift_instruction_fetch.png
+standard_rv32im_performance_testw/standard_shift_register_values.png -> images/standard_shift/standard_shift_register_values.png
+standard_rv32im_performance_testw/standard_shift_writeback.png -> images/standard_shift/standard_shift_writeback.png
+xdotrelu_4possitivetested/custom_adder_tree.png -> images/positive/custom_adder_tree.png
+xdotrelu_4possitivetested/custom_instruction_fetch.png -> images/positive/custom_instruction_fetch.png
+xdotrelu_4possitivetested/custom_multiplication.png -> images/positive/custom_multiplication.png
+xdotrelu_4possitivetested/custom_register_values.png -> images/positive/custom_register_values.png
+xdotrelu_4possitivetested/custom_writeback.png -> images/positive/custom_writeback.png
+xdotrelu_4possitivetested/Screenshot 2026-11-29 010824.png -> images/positive/Screenshot 2026-11-29 010824.png
+xdotrelu4_max_negative_test/max_negative_test_register_values.png -> images/max_negative/max_negative_test_dot_sum.png
+xdotrelu4_max_negative_test/Screenshot 2026-11-29 020617.png -> images/max_negative/max_negative_test_register_values.png
+xdotrelu4_max_negative_test/Screenshot 2026-11-29 020647.png -> images/max_negative/max_negative_test_execution.png
+xdotrelu4_max_negative_test/Screenshot 2026-11-29 020658.png -> images/max_negative/max_negative_test_writeback.png
+xdotrelu4_max_negative_test/Screenshot 2026-11-29 020711.png -> images/max_negative/max_negative_test_adder_tree.png
+xdotrelu4_max_positive_test/max_positive_test_adder_tree.png -> images/max_positive/max_positive_test_adder_tree.png
+xdotrelu4_max_positive_test/max_positive_test_dot_sum.png -> images/max_positive/max_positive_test_dot_sum.png
+xdotrelu4_max_positive_test/max_positive_test_execution.png -> images/max_positive/max_positive_test_execution.png
+xdotrelu4_max_positive_test/max_positive_test_register_values.png -> images/max_positive/max_positive_test_register_values.png
+xdotrelu4_max_positive_test/max_positive_test_writeback.png -> images/max_positive/max_positive_test_writeback.png
+xdotrelu4_negative_test/negative_test_adder_tree.png -> images/negative/negative_test_adder_tree.png
+xdotrelu4_negative_test/negative_test_dot_sum.png -> images/negative/negative_test_dot_sum.png
+xdotrelu4_negative_test/negative_test_execution.png -> images/negative/negative_test_execution.png
+xdotrelu4_negative_test/negative_test_writeback.png -> images/negative/negative_test_writeback.png
+xdotrelu4_negative_test/Screenshot 2026-11-29 013607.png -> images/negative/Screenshot 2026-11-29 013607.png
+xdotrelu4_negative_test/Screenshot 2026-11-29 013615.png -> images/negative/Screenshot 2026-11-29 013615.png
+xdotrelu4_zero_test/Screenshot 2026-11-29 014528.png -> images/zero/Screenshot 2026-11-29 014528.png
+xdotrelu4_zero_test/zero_test_adder_tree.png -> images/zero/zero_test_adder_tree.png
+xdotrelu4_zero_test/zero_test_dot_sum.png -> images/zero/zero_test_dot_sum.png
+xdotrelu4_zero_test/zero_test_execution.png -> images/zero/zero_test_execution.png
+xdotrelu4_zero_test/zero_test_register_values.png -> images/zero/zero_test_register_values.png
+xdotrelu4_zero_test/zero_test_writeback.png -> images/zero/zero_test_writeback.png
+baseline_core.tlv -> rtl/baseline_core.tlv
+custom_xdotrelu4_core.tlv -> rtl/custom_xdotrelu4_core.tlv
+custom_xdotrelu4_final_benchmark.tlv -> benchmarks/custom_xdotrelu4_final_benchmark.tlv
+lui_core.tlv -> rtl/lui_core.tlv
+standard_rv32im_final_benchmark.tlv -> benchmarks/standard_rv32im_final_benchmark.tlv
+standard_rv32im_mul_test.tlv -> tests/standard_rv32im_mul_test.tlv
+standard_rv32im_performance_test.tlv -> tests/standard_rv32im_performance_test.tlv
+standard_rv32im_relu_test.tlv -> tests/standard_rv32im_relu_test.tlv
+standard_rv32im_shift_test.tlv -> tests/standard_rv32im_shift_test.tlv
