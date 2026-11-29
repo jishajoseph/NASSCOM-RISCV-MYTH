@@ -143,17 +143,26 @@ I will be updating this repository throughout the workshop with lecture notes, l
 
 
 
-## Final Project
+## Final Project — XDOTRELU4
 
+[**View the complete custom instruction project**](project_custom_instruction/README.md)
 
+Implemented a custom RISC-V instruction that performs four signed INT8 multiplications, sums the products and applies ReLU in a TL-Verilog processor prototype using Makerchip.
 
-Design and implementation of a pipelined RISC-V processor.
+| Metric | Scalar RV32IM subset | XDOTRELU4 |
+|---|---:|---:|
+| Compute cycles | 24 | 1 |
+| Total cycles including operand setup | 28 | 5 |
+| Output | 16 | 16 |
 
+The measured compute-cycle reduction is 95.83% and total-cycle reduction is 82.14% for this benchmark. These are simulation cycle counts, not measured physical execution time or FPGA timing results.
 
+- [Instruction specification](project_custom_instruction/specification.md)
+- [Functional verification and results](project_custom_instruction/results/verification.md)
+- [Standard benchmark](project_custom_instruction/benchmarks/standard_rv32im_final_benchmark.tlv)
+- [Custom benchmark](project_custom_instruction/benchmarks/custom_xdotrelu4_final_benchmark.tlv)
 
-Source code, processor architecture, simulation waveforms and MakerChip project links will be added upon completion.
-
-
+![Custom benchmark waveform](project_custom_instruction/images/custom_benchmark/custom_benchmark_instruction_count.png)
 
 ## Research Relevance
 
