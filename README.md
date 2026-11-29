@@ -42,15 +42,15 @@ I will be updating this repository throughout the workshop with lecture notes, l
 
 |---|---|---|
 
-| Day 1 | Introduction to RISC-V ISA and GNU Compiler Toolchain | In Progress |
+| Day 1 | Introduction to RISC-V ISA and GNU Compiler Toolchain | Completed |
 
-| Day 2 | Application Binary Interface and basic verification flow | Pending |
+| Day 2 | Application Binary Interface and basic verification flow | Completed |
 
-| Day 3 | Digital logic with TL-Verilog and MakerChip | Pending |
+| Day 3 | Digital logic with TL-Verilog and MakerChip | Completed |
 
-| Day 4 | Basic RISC-V CPU microarchitecture | Pending |
+| Day 4 | Basic RISC-V CPU microarchitecture | Completed |
 
-| Day 5 | Pipelined RISC-V CPU microarchitecture | Pending |
+| Day 5 | Pipelined RISC-V CPU microarchitecture | Completed |
 
 
 
@@ -200,7 +200,7 @@ NASSCOM, MYTH Program organizers, instructors and mentors.
 
 
 
-This repository is actively being updated as I progress through the workshop.
+All five workshop days are completed, and the XDOTRELU4 final project has been submitted for evaluation. Further hardware evaluation is planned as an extension.
 
 
 
